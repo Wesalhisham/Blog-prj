@@ -1,0 +1,33 @@
+
+
+.icone , input{
+    border: 1px solid oklch(0.556 0 0) ;
+    border-radius: 10px;
+    padding: 7px;
+    margin: 5px;
+  a{
+   color:oklch(0.556 0 0)
+  }
+}
+
+button{
+    width: 90%;
+}
+.icone:hover{
+    background: linear-gradient(to right,oklch(70.5% .213 47.604),oklch(64.6% .222 41.116));
+}
+.icone:hover a{
+ color: white;
+}
+.border-top-g{
+    border-top: 1px solid oklch(38.666% 0.00004 271.152);
+}
+.line{
+    height: 3px;
+    width: 45px;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+.link:hover{
+    color: oklch(70.5% .213 47.604);
+}

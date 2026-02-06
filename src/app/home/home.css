@@ -1,0 +1,20 @@
+
+
+#blogs , #article , #discover{
+    h2{
+        font-size: 48px;
+        padding: 100px 10px 20px 10px ;
+    }
+     .half-card{
+        background-color: #161616;
+        
+    }
+    .circle{
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+    }
+}
+#discover{
+    background-color: #111;
+}

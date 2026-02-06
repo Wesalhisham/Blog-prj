@@ -1,0 +1,39 @@
+<main>
+    <section class="py-5">
+        <div class="container-md container-fluid">
+            <h1 class="text-white heaging">اكتشف <span class="spanW">مقالاتنا</span></h1>
+            <p class="t-gray my-4 text-center fs-5 mb-5"> اكتشف الدروس والرؤى وأفضل الممارسات للتطوير الحديث</p>
+            <div class="position-sticky" style="top: 70px">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <input type="search" class="bg-l-black" placeholder="ابحث في المقالات..." [(ngModel)]="searchValue"  (input)="onSearch()">
+                </div>
+                <div class="col-md-8">
+                    <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-3 mt-3" routerLink="/blog" routerLinkActive="activbtn">جميع المقالات</button>
+                    <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-3 mt-3" routerLink="/blog/bright" routerLinkActive="activbtn">إضاءة </button>
+                    <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-3 mt-3" routerLink="/blog/portrate" routerLinkActive="activbtn">بورتريه</button>
+                    <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-3 mt-3" routerLink="/blog/natural" routerLinkActive="activbtn">مناظر طبيعية</button>
+                    <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-3 mt-3" routerLink="/blog/techniqes" routerLinkActive="activbtn">تقنيات</button>
+                    <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-3 mt-3" routerLink="/blog/machines" routerLinkActive="activbtn">معدات</button>
+                </div>
+            </div>
+            </div>
+        </div>
+        
+    </section>
+    <section class="border-top-g pt-4 text-white pb-100">
+        <router-outlet />
+         <!-- <div class="d-flex justify-content-center pb-100 pt-4">
+        <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-2 mt-3" routerLink="all" routerLinkActive="activbtn">1</button>
+        <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-2 mt-3" routerLink="all2" routerLinkActive="activbtn">2</button>
+        <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-2 mt-3" routerLink="all3" routerLinkActive="activbtn">3</button>
+        <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-2 mt-3" routerLink="all4" routerLinkActive="activbtn">4</button>
+        <button class=" bg-l-black rounded-3 py-2 px-3 border-g text-light me-2 mt-3" routerLink="all5" routerLinkActive="activbtn">5</button>
+    
+        </div> -->
+    </section>
+
+   
+       
+    
+</main>

@@ -1,0 +1,14 @@
+nav{
+  
+    img{
+        width: 50px;
+        margin-left: 20px;
+    }
+    
+
+}
+.active{
+    color: white;
+    background-color: oklch(64.6% .222 41.116);
+    border-radius: 40px;
+}

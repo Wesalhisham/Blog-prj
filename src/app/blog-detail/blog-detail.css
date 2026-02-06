@@ -1,0 +1,21 @@
+.post-hero {
+  position: relative;
+  min-height: 80vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.post-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.1)
+  );
+}
+
+.author-card {
+  backdrop-filter: blur(6px);
+  max-width: 260px;
+}

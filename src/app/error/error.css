@@ -1,0 +1,17 @@
+section{
+    direction: rtl;
+    background-color: #0a0a0a;
+}
+h1{
+     font-size: 140px;
+    font-weight: 700;
+   
+    text-align: center;
+    padding-top: 70px;
+     -webkit-text-fill-color: transparent;
+    background:linear-gradient(135deg,#f97316,#fbbf24);
+    background-clip: text;
+}
+.bg-orange{
+    background: linear-gradient(to right,oklch(70.5% .213 47.604),oklch(64.6% .222 41.116));
+}

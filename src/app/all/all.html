@@ -1,0 +1,29 @@
+<main>
+    <div class="container-lg container-fluid">
+        <div class="head d-flex justify-content-between py-3">
+            <p class="t-gray fs-5">عرض <span class="text-white">{{filteredPosts.length}}</span> مقالات</p>
+            <div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                <label class="btn bg-l-dark" for="btnradio2"><i class="fa-solid fa-list"></i></label>
+
+                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked="">
+                <label class="btn " for="btnradio1"> <i class="fa-solid fa-grip-lines"></i></label>
+            </div>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-4 mt-3 article"> 
+                @for (post of filteredPosts; track $index) {
+                   @if($index >=0 && $index <=5){
+                    <div class="col cursor-pointer" [routerLink]="['/blog/post' , post.id]">
+                      <app-card [post]="post"></app-card>
+
+
+                    </div>
+                }
+                }
+            </div>
+            @if(filteredPosts.length === 0){
+                  <h2 class="text-white text-center pt-5" > لا توجد نتائج </h2>
+            }
+          
+    </div>
+</main>

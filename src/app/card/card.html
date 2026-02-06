@@ -1,0 +1,24 @@
+ <div class="card cardx h-100 border-g position-relative" style="background-color:  #161616;">
+    <img [src]="post.image" class="card-img-top" alt="...">
+    <span class="mt-2  me-2 py-1 px-3 text-white position-absolute top-0 bg-black rounded-5">{{post.category}}</span>
+    <div class="card-body">
+        <div>
+            <span class="t-l-gray"><i class="fa-solid fa-clock ms-1"></i>{{post.readTime}}</span>
+            <span class="t-l-gray me-3">{{post.date}}</span>
+        </div>
+        <h5 class=" text-white mt-3 mb-4">{{post.title}}</h5>
+        <p class=" t-l-gray">{{post.excerpt}}</p>
+    </div>
+    <div class="card-footer">
+        <div class="d-flex justify-content-between border-top-g pt-4">
+        <div class="d-flex">
+            <div ><img [src]="post.author.avatar" alt=""class="circle border-g" ></div>
+            <div class="x">
+                <p class="text-white fw-bold ">{{post.author.name}}</p>
+                <p class="t-l-gray fs-14">{{post.author.role}}</p>
+            </div>
+        </div>
+        <a routerLink="/blog" class="text-decoration-none t-orange fs-4"> <i class="fa-solid fa-arrow-left"></i></a>
+    </div>
+    </div>
+</div>

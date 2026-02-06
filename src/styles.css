@@ -1,0 +1,131 @@
+::selection {
+    color: #fff;
+    background-color: #f97316;
+}
+main , footer , nav{
+    direction: rtl;
+    /* background-image: linear-gradient(#26262680 1px, #0000 1px), linear-gradient(90deg, #26262680 1px, #0000 1px); */
+    background-color: #0a0a0a;
+}
+
+.bg-orange{
+    background: linear-gradient(to right,oklch(70.5% .213 47.604),oklch(64.6% .222 41.116));
+}
+.t-orange{
+    color:oklch(70.5% .213 47.604) ;
+}
+.border-orange{
+    border: 1px solid  oklch(41.613% 0.11313 48.093) ;
+}
+.bg-d-orange{
+    background-color: oklch(55.3% .195 38.402);
+}
+.t-gray{
+color:oklch(0.556 0 0)
+}
+.t-l-gray{
+    color: 
+oklch(0.708 0 0);
+}
+.bg-l-black{
+    background-color: #161616;
+}
+.border-g{
+    border: 1px solid oklch(28.199% 0.00145 16.029);
+}
+.border-top-g{
+    border-top: 1px solid oklch(28.199% 0.00145 16.029);
+}
+.heaging{
+    font-size: 68px;
+    color: white;
+    font-weight: 700;
+    line-height: 80px;
+    text-align: center;
+    padding-top: 70px;
+}
+.spanW{
+    -webkit-text-fill-color: transparent;
+    background:linear-gradient(135deg,#f97316,#fbbf24);
+    background-clip: text;
+}
+input{
+    border: 1px solid oklch(37.53% 0.00004 271.152) ;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+}
+ input{
+    color:oklch(0.556 0 0) ;
+    width: 90%;
+ }
+.cursor-pointer {
+  cursor: pointer;
+}
+.overlay{
+    width: 100%;
+    
+    background-color: rgba(0, 0, 0, .2);
+}
+.text-w{
+    color: #ffffffb3;
+}
+.mt-75{
+    margin-top: 75px;
+}
+.article{
+     h2{
+        font-size: 48px;
+        padding: 100px 10px 20px 10px ;
+    }
+     .half-card{
+        background-color: #161616;
+        
+    }
+    .circle{
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+    }
+ }
+ .fs-14{
+    font-size: 12px;
+    margin-top: -15px;
+}
+.x{
+    
+   margin: 8px 10px 0 0;
+}
+.bg-d{
+     background-color: #222121;
+}
+.pb-100{
+    padding-bottom: 100px;}
+    
+.container-cust{
+    width: 50%;
+    margin: auto;
+}
+
+.cardx {
+    h2{
+        font-size: 48px;
+        padding: 100px 10px 20px 10px ;
+    }
+     
+    .circle{
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+    }
+}
+.box{
+    border: 1px solid oklch(38.666% 0.00004 271.152);
+    padding: 20px 5px;
+    border-radius: 25px;
+    transition: all .3s;
+    background-color: #1b1b1b;
+}
+.pt-50{
+    padding-top: 50px;
+}
